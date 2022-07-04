@@ -1,0 +1,82 @@
+Ashnikko:
+1. Daisy
+2. Deal With It [feat. Kelis]
+
+Baby Tate:
+1. Eenie Meenie
+2. I Am [feat. Flo Milli]
+3. Pedi
+4. Slut Him Out Again [feat. Kali]
+
+Bia:
+1. Whole Lotta Money [feat. Nicki Minaj]
+2. London [feat. J. Cole]
+
+Chika:
+1. Crown
+2. FWB
+3. Cinderella, Pt. 2
+
+City Girls:
+1. Pussy Talk [feat. Doja Cat]
+2. Twerkulator
+
+Coi Leray:
+1. No More Parties Remix [feat. Lil Durk]
+2. Twinnem
+3. Blick Blick [feat. Nicki Minaj]
+
+Doechii:
+1. Spookie Coochie
+2. Yucky Blucky Fruitcake
+3. Persuasive
+4. Crazy
+
+Flo Milli:
+1. Roaring 20s
+2. Conceited
+
+Kali:
+1. Do A Bitch
+2. Mmm Mmm [feat. ATL Jacob]
+
+Lakeyah:
+1. Female Goat [feat. City Girls]
+2. Mind Yo Business [feat. Latto]
+
+Latto:
+1. Bitch From Da Souf Remix [feat. Saweetie & Trina]
+2. Muwop [feat. Gucci Mane]
+3. Big Energy
+4. Wheelie [feat. 21 Savage]
+
+Monaleo:
+1. Beating Down Yo Block
+2. We Not Humping Remix [feat. Flo Milli]
+
+ppcocaine:
+1. DDLG
+2. Homie Hopper
+
+Rico Nasty:
+1. Own It
+2. OHFR?
+3. Money [feat. Flo Milli]
+
+Saweetie:
+1. Tap In
+2. Back to the Streets [feat. Jhene Aiko]
+3. Best Friend [feat. Doja Cat]
+4. Closer [feat. H.E.R.]
+
+Tay Money:
+1. Bussin
+2. The Assignment
+
+Miscellaneous:
+1. Cupcakke - Discounts
+2. Erica Banks - Buss It
+3. GloRilla - F.N.F. (Let's Go) [with Hitkidd]
+4. KenTheMan - He Be Like
+5. NextYoungin - 3 Musketeers
+6. Rubi Rose - Big Mouth

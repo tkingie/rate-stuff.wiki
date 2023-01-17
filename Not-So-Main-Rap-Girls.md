@@ -6,7 +6,7 @@ Baby Tate:
 1. Eenie Meenie
 2. I Am [feat. Flo Milli]
 3. Pedi
-4. Slut Him Out Again [feat. Kali]
+4. Hey Mickey
 
 Bia:
 1. Whole Lotta Money [feat. Nicki Minaj]
@@ -25,6 +25,7 @@ Coi Leray:
 1. No More Parties Remix [feat. Lil Durk]
 2. Twinnem
 3. Blick Blick [feat. Nicki Minaj]
+4. Players
 
 Doechii:
 1. Spookie Coochie
@@ -35,6 +36,16 @@ Doechii:
 Flo Milli:
 1. Roaring 20s
 2. Conceited
+
+GloRilla:
+1. F.N.F. (Let's Go) [with Hitkidd]
+2. Tomorrow 2 [with Cardi B]
+
+Ice Spice:
+1. No Clarity
+2. Munch (Feelin' U)
+3. Bikini Bottom
+4. In Ha Mood
 
 Kali:
 1. Do A Bitch
@@ -48,11 +59,12 @@ Latto:
 1. Bitch From Da Souf Remix [feat. Saweetie & Trina]
 2. Muwop [feat. Gucci Mane]
 3. Big Energy
-4. Wheelie [feat. 21 Savage]
+4. FTCU [feat. GloRilla & Gangsta Boo]
 
 Monaleo:
 1. Beating Down Yo Block
 2. We Not Humping Remix [feat. Flo Milli]
+3. Body Bag
 
 ppcocaine:
 1. DDLG
@@ -76,7 +88,6 @@ Tay Money:
 Miscellaneous:
 1. Cupcakke - Discounts
 2. Erica Banks - Buss It
-3. GloRilla - F.N.F. (Let's Go) [with Hitkidd]
-4. KenTheMan - He Be Like
-5. NextYoungin - 3 Musketeers
-6. Rubi Rose - Big Mouth
+3. KenTheMan - He Be Like
+4. NextYoungin - 3 Musketeers
+5. Rubi Rose - Big Mouth

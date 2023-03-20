@@ -8,6 +8,7 @@
 * Børns - Electric Love
 * Charli XCX - Unlock It
 * Demi Lovato - Cool for the Summer
+* FKA twigs - Cellophane
 * Fleetwood Mac - Dreams
 * Frank Ocean - Lost
 * Ghost Town DJs - My Boo

@@ -23,6 +23,8 @@
 * Mac DeMarco - Heart to Heart
 * Mac Miller - The Spins
 * Måneskin - Beggin'
+* Mariah Carey - It's a Wrap
+* Mariah Carey - Obsessed
 * Marina - Primadonna
 * Matthew Wilder - Break My Stride
 * Melanie Martinez - Play Date

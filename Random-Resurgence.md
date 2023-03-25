@@ -42,6 +42,7 @@
 * Paul Anka - Put Your Head on My Shoulder
 * Pharrell Williams - Just a Cloud Away
 * Pia Mia - Do It Again
+* Reba McEntire - I'm a Survivor
 * Sam Smith - Like I Can
 * Sia - Unstoppable
 * Simple Plan - I'm Just a Kid

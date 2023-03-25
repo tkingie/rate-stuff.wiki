@@ -13,6 +13,7 @@
 * Frank Ocean - Lost
 * Ghost Town DJs - My Boo
 * GoldLink - Crew
+* Gym Class Heroes - Cupid's Chokehold
 * J. Cole - No Role Modelz
 * Kate Bush - Running Up That Hill
 * Kendrick Lamar - Money Trees
@@ -37,6 +38,7 @@
 * Olivia Newton-John - Hopelessly Devoted to You
 * One Direction - Night Changes
 * Paloma Faith - Only Love Can Hurt Like This
+* Patrice Rushen - Forget Me Nots
 * Paul Anka - Put Your Head on My Shoulder
 * Pharrell Williams - Just a Cloud Away
 * Pia Mia - Do It Again

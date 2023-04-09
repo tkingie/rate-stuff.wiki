@@ -67,7 +67,7 @@ Monaleo:
 
 ppcocaine:
 1. DDLG
-2. Homie Hopper
+2. 3 Musketeers [with NextYoungin]
 
 Rico Nasty:
 1. Own It
@@ -90,5 +90,4 @@ Miscellaneous:
 3. Erica Banks - Buss It
 4. KenTheMan - He Be Like
 5. Lola Brooke - Don't Play With It
-6. NextYoungin - 3 Musketeers
-7. Rubi Rose - Big Mouth
+6. Rubi Rose - Big Mouth

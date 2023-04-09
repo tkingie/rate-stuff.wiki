@@ -1,6 +1,7 @@
 Ashnikko:
 1. Daisy
 2. Deal With It [feat. Kelis]
+3. Slumber Party [feat. Princess Nokia]
 
 Baby Tate:
 1. Eenie Meenie

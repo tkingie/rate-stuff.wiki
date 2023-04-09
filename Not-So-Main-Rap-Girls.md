@@ -15,7 +15,6 @@ Bia:
 Chika:
 1. Crown
 2. FWB
-3. Cinderella, Pt. 2
 
 City Girls:
 1. Pussy Talk [feat. Doja Cat]
@@ -86,9 +85,10 @@ Tay Money:
 2. The Assignment
 
 Miscellaneous:
-1. Cupcakke - Discounts
-2. Erica Banks - Buss It
-3. KenTheMan - He Be Like
-4. NextYoungin - 3 Musketeers
-5. Rubi Rose - Big Mouth
-6. Big Boss Vette - Pretty Girls Walk
+1. Big Boss Vette - Pretty Girls Walk
+2. Cupcakke - Discounts
+3. Erica Banks - Buss It
+4. KenTheMan - He Be Like
+5. Lola Brooke - Don't Play With It
+6. NextYoungin - 3 Musketeers
+7. Rubi Rose - Big Mouth

@@ -55,22 +55,22 @@ Miscellaneous:
 6. Surf Mesa - ily (with Emilee)
 
 MAYBES:
-Avicii - Lonely Together (with Rita Ora)
-Avicii - The Nights (with Felix Jaehn)
-Calvin Harris - My Way
-Cheat Codes - No Promises (with Demi Lovato)
-Clean Bandit - Rockabye (with Anne-Marie & Sean Paul)
-DJ Snake - Let Me Love You (with Justin Bieber)
-Duke Dumont - I Got U (with Jax Jones)
-Galantis - No Money
-Hailee Steinfeld - Most Girls
-Jack Ü - Where Are Ü Now (with Justin Bieber)
-Justin Bieber - What Do You Mean?
-Major Lazer - Cold Water (with Justin Bieber & MØ)
-Major Lazer - Lean On (with DJ Snake & MØ)
-Maroon 5 - Don't Wanna Know (with Kendrick Lamar)
-Mura Masa - 1 Night (with Charli XCX)
-PNAU - Go Bang
-Sia - Cheap Thrills
-Vin Diesel - Feel Like I Do
-XXXTENTACION - Arms Around You (with Lil Pump, Swae Lee & Maluma)
+1. Avicii - Lonely Together (with Rita Ora)
+2. Avicii - The Nights (with Felix Jaehn)
+3. Calvin Harris - My Way
+4. Cheat Codes - No Promises (with Demi Lovato)
+5. Clean Bandit - Rockabye (with Anne-Marie & Sean Paul)
+6. DJ Snake - Let Me Love You (with Justin Bieber)
+7. Duke Dumont - I Got U (with Jax Jones)
+8. Galantis - No Money
+9. Hailee Steinfeld - Most Girls
+10. Jack Ü - Where Are Ü Now (with Justin Bieber)
+11. Justin Bieber - What Do You Mean?
+12. Major Lazer - Cold Water (with Justin Bieber & MØ)
+13. Major Lazer - Lean On (with DJ Snake & MØ)
+14. Maroon 5 - Don't Wanna Know (with Kendrick Lamar)
+15. Mura Masa - 1 Night (with Charli XCX)
+16. PNAU - Go Bang
+17. Sia - Cheap Thrills
+18. Vin Diesel - Feel Like I Do
+19. XXXTENTACION - Arms Around You (with Lil Pump, Swae Lee & Maluma)

@@ -2,6 +2,7 @@ US:
 1. Adam Lambert - Ghost Town
 1. Adam Lambert - If I Had You
 1. Adam Lambert - Whataya Want From Me
+1. Baylor Wilson - Sticky Situation
 1. Bea Miller - Feel Something
 1. Bea Miller - Fire N Gold
 1. Calum Scott - Dancing On My Own
@@ -57,6 +58,7 @@ US:
 1. Tate McRae - 10:35 [with Tiesto]
 1. Tate McRae - She's All I Wanna Be
 1. Tate McRae - You Broke Me First
+1. Whitney Duncan - Skinny Dippin'
 
 UK:
 1. Alexandra Burke - All Night Long [with Pitbull]

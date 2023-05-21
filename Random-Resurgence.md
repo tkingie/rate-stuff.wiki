@@ -4,6 +4,7 @@
 * Akon - Bananza (Belly Dancer)
 * Bag Raiders - Shooting Stars
 * Beach House - Space Song
+* Becky G - Shower
 * Black Eyed Peas - Imma Be
 * Børns - Electric Love
 * Charli XCX - Unlock It

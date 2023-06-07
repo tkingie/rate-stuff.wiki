@@ -63,9 +63,8 @@ Monaleo:
 3. Body Bag
 
 Rico Nasty:
-1. Own It
-2. OHFR?
-3. Money [feat. Flo Milli]
+1. OHFR?
+2. Money [feat. Flo Milli]
 
 Saweetie:
 1. Tap In
@@ -89,3 +88,4 @@ Miscellaneous:
 8. Lola Brooke - Don't Play With It [feat. Billy B]
 9. NextYoungin - 3 Musketeers [with ppcocaine]
 10. Rubi Rose - Big Mouth
+11. Sexyy Red - Pound Town 2 [feat. Nicki Minaj & Tay Keith]

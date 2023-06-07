@@ -55,15 +55,12 @@ Latto:
 3. Big Energy
 4. FTCU [feat. GloRilla & Gangsta Boo]
 5. Lottery [feat. Lu Kala]
+6. Put It On Da Floor Again [feat. Cardi B]
 
 Monaleo:
 1. Beating Down Yo Block
 2. We Not Humping Remix [feat. Flo Milli]
 3. Body Bag
-
-ppcocaine:
-1. DDLG
-2. 3 Musketeers [with NextYoungin]
 
 Rico Nasty:
 1. Own It
@@ -90,4 +87,5 @@ Miscellaneous:
 6. KenTheMan - He Be Like
 7. Lakeyah - Female Goat [feat. City Girls]
 8. Lola Brooke - Don't Play With It [feat. Billy B]
-9. Rubi Rose - Big Mouth
+9. NextYoungin - 3 Musketeers [with ppcocaine]
+10. Rubi Rose - Big Mouth

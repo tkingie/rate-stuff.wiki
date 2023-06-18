@@ -47,7 +47,7 @@ Martin Garrix:
 
 Major Lazer:
 1. Bubble Butt [with Bruno Mars, 2 Chainz, Tyga & Mystic]
-2. Cold Water [with Justin Bieber & M0]
+2. Cold Water [with Justin Bieber & MØ]
 3. Que Calor [with J Balvin & El Alfa]
 
 Mura Masa:
@@ -56,7 +56,7 @@ Mura Masa:
 
 Rudimental:
 1. Feel the Love [with John Newman]
-2. Lay It All on ME [with Ed Sheeran]
+2. Lay It All on Me [with Ed Sheeran]
 
 Skrillex:
 1. Purple Lamborghini [with Rick Ross]
@@ -79,7 +79,7 @@ Zedd:
 Miscellaneous:
 1. Cashmere Cat - Wild Love [with The Weeknd & Francis and the Lights]
 2. Diplo - Don't Forget My Love [with Miguel]
-3. Gesaffelstein - Lost in the Flame [with The Weeknd]
+3. Gesaffelstein - Lost in the Fire [with The Weeknd]
 4. Jack U - Where Are U Now [with Justin Bieber]
 5. Joel Corry - Head & Heart [with MNEK]
 6. Matoma - All Night [with The Vamps]

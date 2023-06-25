@@ -53,7 +53,6 @@ Latto:
 1. Bitch From Da Souf Remix [feat. Saweetie & Trina]
 2. Muwop [feat. Gucci Mane]
 3. Big Energy
-4. FTCU [feat. GloRilla & Gangsta Boo]
 5. Lottery [feat. Lu Kala]
 6. Put It On Da Floor Again [feat. Cardi B]
 

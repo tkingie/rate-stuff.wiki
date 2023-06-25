@@ -110,3 +110,87 @@ Exclusions:
 1. One Direction - rated albums
 1. Pussycat Dolls - only one member came from reality TV
 1. everyone from Drag Race - they have their own rate
+
+Compromise List:
+
+Idol:
+
+1. Adam Lambert - Ghost Town
+1. Adam Lambert - If I Had You
+1. Adam Lambert - Whataya Want From Me
+1. Carrie Underwood - Before He Cheats
+1. Carrie Underwood - Jesus, Take The Wheel
+1. Clay Aiken - The Way
+1. Daughtry - Feels Like Tonight
+1. Daughtry - Home
+1. Daughtry - It's Not Over
+1. David Archuleta - Crush
+1. David Cook - Light On
+1. Elliott Yamin - Wait For You
+1. Fantasia - When I See U
+1. Fantasia - Without Me [with Kelly Rowland & Missy Elliot)
+1. Gabby Barrett - I Hope
+1. Gabby Barrett - The Good Ones
+1. Haley Reinhart - Free
+1. Jennifer Hudson - And I Am Telling You I'm Not Going
+1. Jennifer Hudson - Spotlight
+1. Jessica Sanchez - Tonight [with Ne-Yo]
+1. Jordin Sparks - Battlefield
+1. Jordin Sparks - No Air [with Chris Brown]
+1. Jordin Sparks - One Step at a Time
+1. Jordin Sparks - Tattoo
+1. Katharine McPhee - Over It
+1. Kellie Pickler - The Best Days of Our Lives
+1. Kelly Clarkson - A Moment Like This
+1. Kelly Clarkson - Miss Independent
+1. Kris Allen - Live Like We're Dying
+1. Lauren Alaina - Road Less Traveled
+1. Lauren Alaina - What Ifs [with Kane Brown]
+1. Lauren Spencer Smith - Fingers Crossed
+1. Mandisa - Overcomer
+1. Phillip Phillips - Gone, Gone, Gone
+1. Phillip Phillips - Home
+1. Pia Toscano - This Time
+1. Ruben Studdard - Sorry 2004
+1. Scotty McCreery - Five More Minutes
+
+X Factor:
+
+1. Alexandra Burke - Bad Boys [with Flo Rida]
+1. Alexandra Burke - Broken Heels
+1. Alexandra Burke - Start Without You [with Laza Morgan]
+1. Bea Miller - Feel Something
+1. Bea Miller - Fire N Gold
+1. Calum Scott - Dancing On My Own
+1. Calum Scott - Where Are You Now [with Lost Frequencies]
+1. Cher Lloyd - Oath [with Becky G]
+1. Cher Lloyd - Swagger Jagger
+1. Cher Lloyd - Want U Back
+1. Diana Vickers - Once
+1. Ella Henderson - Ghost
+1. Ella Henderson - Let's Go Home Together [with Tom Grennan]
+1. Emblem3 - Chloe (You're the One I Want)
+1. Fifth Harmony - Sledgehammer
+1. Fifth Harmony - Worth It [with Kid Ink]
+1. Fletcher - Becky's So Hot
+1. Fletcher - Undrunk
+1. Fleur East - Sax
+1. James Arthur - Lasting Lover [with Sigala]
+1. James Arthur - Say You Won't Let Go
+1. Jedward - Lipstick
+1. JLS - Everybody In Love
+1. JLS - Beat Again
+1. Leona Lewis - Better In Time
+1. Leona Lewis - Bleeding Love
+1. Leona Lewis - Collide
+1. Little Mix - DNA
+1. Little Mix - Wings
+1. Louisa Johnson - So Good
+1. Louisa Johnson - Tears [with Clean Bandit]
+1. Louisa Johnson - Yes [with 2 Chainz]
+1. Olly Murs - Dance With Me Tonight
+1. Olly Murs - Heart Skips a Beat [with Rizzle Kicks]
+1. Olly Murs - Troublemaker [with Flo Rida]
+1. Olly Murs - Up [with Demi Lovato]
+1. One Direction - One Thing
+1. One Direction - What Makes You Beautiful

@@ -159,30 +159,26 @@ X Factor:
 1. Alexandra Burke - Bad Boys [with Flo Rida]
 1. Alexandra Burke - Broken Heels
 1. Alexandra Burke - Start Without You [with Laza Morgan]
-1. Bea Miller - Feel Something
-1. Bea Miller - Fire N Gold
-1. Calum Scott - Dancing On My Own
-1. Calum Scott - Where Are You Now [with Lost Frequencies]
+1. Ben Haenow - Secondhand Heart [with Kelly Clarkson]
 1. Cher Lloyd - Oath [with Becky G]
 1. Cher Lloyd - Swagger Jagger
 1. Cher Lloyd - Want U Back
+1. Diana Vickers - My Wicked Heart
 1. Diana Vickers - Once
+1. Ella Henderson - Crazy What Love Can Do [with David Guetta & Becky Hill]
 1. Ella Henderson - Ghost
 1. Ella Henderson - Let's Go Home Together [with Tom Grennan]
-1. Emblem3 - Chloe (You're the One I Want)
-1. Fifth Harmony - Sledgehammer
-1. Fifth Harmony - Worth It [with Kid Ink]
-1. Fletcher - Becky's So Hot
-1. Fletcher - Undrunk
 1. Fleur East - Sax
 1. James Arthur - Lasting Lover [with Sigala]
 1. James Arthur - Say You Won't Let Go
 1. Jedward - Lipstick
-1. JLS - Everybody In Love
 1. JLS - Beat Again
+1. JLS - Everybody In Love
+1. JLS - The Club Is Alive
 1. Leona Lewis - Better In Time
 1. Leona Lewis - Bleeding Love
 1. Leona Lewis - Collide
+1. Little Mix - Change Your Life
 1. Little Mix - DNA
 1. Little Mix - Wings
 1. Louisa Johnson - So Good
@@ -194,3 +190,5 @@ X Factor:
 1. Olly Murs - Up [with Demi Lovato]
 1. One Direction - One Thing
 1. One Direction - What Makes You Beautiful
+1. Shayne Ward - Breathless
+1. Shayne Ward - That's My Goal

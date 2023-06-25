@@ -184,11 +184,13 @@ X Factor:
 1. Louisa Johnson - So Good
 1. Louisa Johnson - Tears [with Clean Bandit]
 1. Louisa Johnson - Yes [with 2 Chainz]
+1. Lucy Spraggan - Last Night (Beer Fear)
 1. Olly Murs - Dance With Me Tonight
 1. Olly Murs - Heart Skips a Beat [with Rizzle Kicks]
 1. Olly Murs - Troublemaker [with Flo Rida]
 1. Olly Murs - Up [with Demi Lovato]
 1. One Direction - One Thing
 1. One Direction - What Makes You Beautiful
+1. Rak-Su - I Want You To Freak
 1. Shayne Ward - Breathless
 1. Shayne Ward - That's My Goal

@@ -59,7 +59,6 @@ Latto:
 Monaleo:
 1. Beating Down Yo Block
 2. We Not Humping Remix [feat. Flo Milli]
-3. Body Bag
 
 Rico Nasty:
 1. OHFR?
@@ -78,14 +77,15 @@ Tay Money:
 Miscellaneous:
 1. Audrey Nuna - Damn Right
 1. Big Boss Vette - Pretty Girls Walk
-2. Cupcakke - Discounts
-3. Erica Banks - Buss It
-4. Flyana Boss - You Wish
-4. HitKidd - Shabooya [feat. Gloss Up, K Carbon, Slimeroni & Aleza]
-5. iCandy - Keep Dat N****
-6. KenTheMan - He Be Like
-7. Lakeyah - Female Goat [feat. City Girls]
-8. Lola Brooke - Don't Play With It [feat. Billy B]
-9. NextYoungin - 3 Musketeers [with ppcocaine]
-10. Rubi Rose - Big Mouth
-11. Sexyy Red - Pound Town 2 [feat. Nicki Minaj & Tay Keith]
+1. Cupcakke - Discounts
+1. Erica Banks - Buss It
+1. FendiDa Rappa - Point Me 2 [with Cardi B]
+1. Flyana Boss - You Wish
+1. HitKidd - Shabooya [feat. Gloss Up, K Carbon, Slimeroni & Aleza]
+1. iCandy - Keep Dat N****
+1. KenTheMan - He Be Like
+1. Lakeyah - Female Goat [feat. City Girls]
+1. Lola Brooke - Don't Play With It [feat. Billy B]
+1. NextYoungin - 3 Musketeers [with ppcocaine]
+1. Rubi Rose - Big Mouth
+1. Sexyy Red - Pound Town 2 [feat. Nicki Minaj & Tay Keith]

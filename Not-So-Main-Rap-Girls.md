@@ -7,7 +7,7 @@ Baby Tate:
 1. Eenie Meenie
 2. I Am [feat. Flo Milli]
 3. Pedi
-4. Hey, Mickey! [feat. Saweetie]
+4. Hey, Mickey!
 
 Bia:
 1. Whole Lotta Money [feat. Nicki Minaj]
@@ -62,7 +62,7 @@ Monaleo:
 
 Rico Nasty:
 1. OHFR?
-2. Money [feat. Flo Milli]
+2. Pussy Poppin
 
 Saweetie:
 1. Tap In
@@ -75,7 +75,6 @@ Tay Money:
 2. The Assignment
 
 Miscellaneous:
-1. Audrey Nuna - Damn Right
 1. Big Boss Vette - Pretty Girls Walk
 1. Cupcakke - Discounts
 1. Erica Banks - Buss It
@@ -83,9 +82,22 @@ Miscellaneous:
 1. Flyana Boss - You Wish
 1. HitKidd - Shabooya [feat. Gloss Up, K Carbon, Slimeroni & Aleza]
 1. iCandy - Keep Dat N****
-1. KenTheMan - He Be Like
+1. KenTheMan - Not My N****
 1. Lakeyah - Female Goat [feat. City Girls]
 1. Lola Brooke - Don't Play With It [feat. Billy B]
 1. NextYoungin - 3 Musketeers [with ppcocaine]
 1. Rubi Rose - Big Mouth
 1. Sexyy Red - Pound Town 2 [feat. Nicki Minaj & Tay Keith]
+1. TiaCorine - FreakyT
+
+Potential Additions:
+1. Cardi B - Hot Shit [feat. Kanye West & Lil Durk]
+1. Cardi B - Up
+1. Cardi B - WAP [feat. Megan Thee Stallion]
+1. Doja Cat - Vegas
+1. Megan Thee Stallion - Megan's Piano
+1. Megan Thee Stallion - Thot Shit
+1. Nicki Minaj - Barbie World [with Ice Spice & Aqua]
+1. Nicki Minaj - Do We Have a Problem? [with Lil Baby]
+1. Nicki Minaj - Red Ruby Da Sleeze
+1. Nicki Minaj - Super Freaky Girl

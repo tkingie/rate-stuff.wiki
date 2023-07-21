@@ -47,6 +47,7 @@ Sigala:
 4. Sweet Lovin' (with Bryn Christopher)
 
 Miscellaneous:
+1. Frenship - Capsize (with Emily Warren)
 1. Kungs - This Girl (with Cookin' on 3 Burners)
 2. Martin Jensen - Solo Dance
 3. Mike Perry - The Ocean

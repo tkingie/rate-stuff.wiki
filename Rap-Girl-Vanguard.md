@@ -4,10 +4,10 @@ Ashnikko:
 3. Slumber Party [feat. Princess Nokia]
 
 Baby Tate:
-1. Eenie Meenie
-2. I Am [feat. Flo Milli]
-3. Pedi
-4. Hey, Mickey!
+1. I Am [feat. Flo Milli]
+2. Pedi
+3. Hey, Mickey!
+4. Sl*t Him Out [feat. Kaliii]
 
 Bia:
 1. Whole Lotta Money [feat. Nicki Minaj]
@@ -45,7 +45,7 @@ Ice Spice:
 4. In Ha Mood
 5. Princess Diana [feat. Nicki Minaj]
 
-Kali:
+Kaliii:
 1. Mmm Mmm [feat. ATL Jacob]
 2. Area Codes
 
@@ -89,15 +89,3 @@ Miscellaneous:
 1. Rubi Rose - Big Mouth
 1. Sexyy Red - Pound Town 2 [feat. Nicki Minaj & Tay Keith]
 1. TiaCorine - FreakyT
-
-Potential Additions:
-1. Cardi B - Hot Shit [feat. Kanye West & Lil Durk]
-1. Cardi B - Up
-1. Cardi B - WAP [feat. Megan Thee Stallion]
-1. Doja Cat - Vegas
-1. Megan Thee Stallion - Megan's Piano
-1. Megan Thee Stallion - Thot Shit
-1. Nicki Minaj - Barbie World [with Ice Spice & Aqua]
-1. Nicki Minaj - Do We Have a Problem? [with Lil Baby]
-1. Nicki Minaj - Red Ruby Da Sleeze
-1. Nicki Minaj - Super Freaky Girl

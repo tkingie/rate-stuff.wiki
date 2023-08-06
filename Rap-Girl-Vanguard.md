@@ -26,13 +26,9 @@ Coi Leray:
 Doechii:
 1. Spookie Coochie
 2. Yucky Blucky Fruitcake
-3. Persuasive
+3. Persuasive [feat. SZA]
 4. Crazy
 5. What It Is (Block Boy)
-
-Flo Milli:
-1. Roaring 20s
-2. Conceited
 
 GloRilla:
 1. F.N.F. (Let's Go) [with HitKidd]
@@ -43,6 +39,7 @@ Ice Spice:
 2. Bikini Bottom
 3. In Ha Mood
 4. Princess Diana [feat. Nicki Minaj]
+5. Barbie World [with Nicki Minaj & Aqua]
 
 Kaliii:
 1. Mmm Mmm [feat. ATL Jacob]
@@ -82,6 +79,7 @@ Miscellaneous:
 1. Cupcakke - Discounts
 1. Erica Banks - Buss It
 1. FendiDa Rappa - Point Me 2 [with Cardi B]
+1. Flo Milli - Conceited
 1. Flyana Boss - You Wish
 1. HitKidd - Shabooya [feat. Gloss Up, K Carbon, Slimeroni & Aleza]
 1. iCandy - Keep Dat N****

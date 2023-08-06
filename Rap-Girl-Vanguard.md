@@ -4,9 +4,9 @@ Ashnikko:
 3. Slumber Party [feat. Princess Nokia]
 
 Baby Tate:
-1. I Am [feat. Flo Milli]
-2. Pedi
-3. Hey, Mickey!
+1. Hey, Mickey!
+2. I Am [feat. Flo Milli]
+3. Pedi
 4. Sl*t Him Out [feat. Kaliii]
 
 Bia:
@@ -39,11 +39,10 @@ GloRilla:
 2. Tomorrow 2 [with Cardi B]
 
 Ice Spice:
-1. No Clarity
-2. Munch (Feelin' U)
-3. Bikini Bottom
-4. In Ha Mood
-5. Princess Diana [feat. Nicki Minaj]
+1. Munch (Feelin' U)
+2. Bikini Bottom
+3. In Ha Mood
+4. Princess Diana [feat. Nicki Minaj]
 
 Kaliii:
 1. Mmm Mmm [feat. ATL Jacob]
@@ -70,6 +69,10 @@ Saweetie:
 3. Best Friend [feat. Doja Cat]
 4. Closer [feat. H.E.R.]
 
+Sexyy Red:
+1. Pound Town 2 [feat. Nicki Minaj & Tay Keith]
+2. SkeeYee
+
 Tay Money:
 1. Bussin
 2. The Assignment
@@ -87,5 +90,9 @@ Miscellaneous:
 1. Lola Brooke - Don't Play With It [feat. Billy B]
 1. NextYoungin - 3 Musketeers [with ppcocaine]
 1. Rubi Rose - Big Mouth
-1. Sexyy Red - Pound Town 2 [feat. Nicki Minaj & Tay Keith]
 1. TiaCorine - FreakyT
+
+Bonus Rate - Silly Samples:
+1. Coi Leray - My Body
+1. Ice Spice - No Clarity
+1. Kaliii - K Toven

@@ -94,3 +94,4 @@ Bonus Rate - Silly Samples:
 1. Coi Leray - My Body
 1. Ice Spice - No Clarity
 1. Kaliii - K Toven
+1. Sexyy Red - Ah Thousand Jugs

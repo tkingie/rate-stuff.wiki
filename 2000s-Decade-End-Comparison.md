@@ -26,7 +26,7 @@ BOTH:
 1. Snoop Dogg - Drop It Like It's Hot (rated x1)
 1. Rihanna - Umbrella (rated x2)
 1. Justin Timberlake - SexyBack (rated x1)
-1. Jason Mraz (rated x1)
+1. Jason Mraz - I'm Yours (rated x1)
 1. Janet Jackson - All For You
 1. Katy Perry - I Kissed A Girl (rated x2)
 1. Matchbox Twenty - Unwell

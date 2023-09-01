@@ -32,7 +32,7 @@
 1. KT Tunstall - Suddenly I See
 1. Leona Lewis - Better In Time
 1. Leona Lewis - Bleeding Love
-1. Michelle Branch - All I Wanted
+1. Michelle Branch - All You Wanted
 1. Michelle Branch - Are You Happy Now?
 1. Michelle Branch - Everywhere
 1. Michelle Branch - The Game Of Love

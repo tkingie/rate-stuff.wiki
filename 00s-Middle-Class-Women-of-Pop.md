@@ -48,5 +48,8 @@
 1. The Pussycat Dolls - Stickwitu
 1. The Pussycat Dolls - I Hate This Part
 1. The Pussycat Dolls - When I Grow Up
+1. Sara Bareilles - Brave
+1. Sara Bareilles - King of Anything
+1. Sara Bareilles - Love Song
 1. Vanessa Carlton - A Thousand Miles
 1. Vanessa Carlton - Ordinary Day

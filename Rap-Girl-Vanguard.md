@@ -11,9 +11,10 @@ Bia:
 1. Whole Lotta Money [feat. Nicki Minaj]
 2. London [feat. J. Cole]
 
-City Girls:
+City Girls/JT:
 1. Pussy Talk [feat. Doja Cat]
 2. Twerkulator
+3. Okay
 
 Coi Leray:
 1. No More Parties Remix [feat. Lil Durk]
@@ -37,6 +38,7 @@ GloRilla:
 2. Tomorrow 2 [with Cardi B]
 3. Yeah Glo!
 4. Wanna Be [feat. Megan Thee Stallion]
+5. TGIF
 
 Ice Spice:
 1. Munch (Feelin' U)
@@ -91,10 +93,8 @@ Miscellaneous:
 1. Flyana Boss - You Wish
 1. HitKidd - Shabooya [feat. Gloss Up, K Carbon, Slimeroni & Aleza]
 1. iCandy - Keep Dat N****
-1. Lakeyah - Female Goat [feat. City Girls]
 1. Lola Brooke - Don't Play With It [feat. Billy B]
 1. NextYoungin - 3 Musketeers [with ppcocaine]
-1. Rubi Rose - Big Mouth
 1. TiaCorine - FreakyT
 
 Bonus Rate - Silly Samples:

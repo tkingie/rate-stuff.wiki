@@ -1,3 +1,4 @@
+* Abba - Slipping Through My Fingers
 * Aly & AJ - Potential Breakup Song
 * Arctic Monkeys - 505
 * Arctic Monkeys - I Wanna Be Yours
@@ -5,12 +6,13 @@
 * Bag Raiders - Shooting Stars
 * Beach House - Space Song
 * Becky G - Shower
-* Black Eyed Peas - Imma Be
 * Børns - Electric Love
+* Cage the Elephant - Cigarette Daydreams
 * Charli XCX - Unlock It
 * Demi Lovato - Cool for the Summer
 * FKA twigs - Cellophane
 * Fleetwood Mac - Dreams
+* Florence + The Machine - Dog Days Are Over
 * Frank Ocean - Lost
 * Ghost Town DJs - My Boo
 * GoldLink - Crew
@@ -21,7 +23,6 @@
 * Lady Gaga - Bloody Mary
 * Lil Baby - Freestyle
 * Lizzo - Good As Hell
-* Lizzo - Truth Hurts
 * Mac DeMarco - Heart to Heart
 * Mac Miller - The Spins
 * Måneskin - Beggin'
@@ -33,6 +34,7 @@
 * Metallica - Master of Puppets
 * Miguel - Sure Thing
 * The Neighbourhood - Sweater Weather
+* Natasha Bedingfield - Unwritten
 * Nelly Furtado - Promiscuous
 * Nelly Furtado - Say It Right
 * Nirvana - Something in the Way
@@ -43,16 +45,20 @@
 * Paul Anka - Put Your Head on My Shoulder
 * Pharrell Williams - Just a Cloud Away
 * Pia Mia - Do It Again
+* Playboi Carti - Sky
 * Reba McEntire - I'm a Survivor
 * Sam Smith - Like I Can
 * Sia - Unstoppable
 * Simple Plan - I'm Just a Kid
+* Sophie Ellis-Bextor - Murder on the Dancefloor
 * Steve Lacy - Dark Red
 * Stromae - Alors on danse
 * Tame Impala - The Less I Know The Better
+* Taylor Swift - Cruel Summer
 * Tears for Fears - Everybody Wants to Rule the World
 * Thundercat - Them Changes
 * Tom Odell - Another Love
+* Tyler, the Creator - See You Again
 * The Weeknd - Die For You
 * Wheatus - Teenage Dirtbag
 * Willow - Wait a Minute!

@@ -36,6 +36,7 @@ Yes:
 1. Lil Durk - Broadway Girls (feat. Morgan Wallen)
 1. Lil Nas X - Old Town Road (feat. Billy Ray Cyrus)
 1. Luke Combs - Fast Car
+1. Luke Combs - Forever After All
 1. Machine Gun Kelly - Lonely Road (with Jelly Roll)
 1. Maren Morris - The Bones
 1. Marshmello - Miles On It (with Kane Brown)
@@ -49,6 +50,7 @@ Yes:
 1. Nelly - Lil Bit (with Florida Georgia Line)
 1. Niall Horan - Seeing Blind (with Maren Morris)
 1. Oliver Anthony Music - Rich Men North of Richmond
+1. Orville Peck - Dead of Night
 1. Orville Peck - Midnight Ride (with Kylie Minogue & Diplo)
 1. Post Malone - I Had Some Help (feat. Morgan Wallen)
 1. Sam Hunt - Body Like a Back Road
@@ -74,5 +76,6 @@ Maybe:
 1. David Morris - Dutton Ranch Freestyle
 1. Elle King - Drunk (And I Don't Wanna Go Home) (with Miranda Lambert)
 1. Keith Urban - The Fighter (feat. Carrie Underwood)
+1. Lainey Wilson - Heart Like a Truck
 1. Noah Cyrus - July (feat. Leon Bridges)
 1. RMR - Rascal

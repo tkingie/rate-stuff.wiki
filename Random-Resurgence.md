@@ -9,6 +9,7 @@
 * Børns - Electric Love
 * Cage the Elephant - Cigarette Daydreams
 * Charli XCX - Unlock It
+* Clean Bandit - Symphony
 * Demi Lovato - Cool for the Summer
 * FKA twigs - Cellophane
 * Fleetwood Mac - Dreams

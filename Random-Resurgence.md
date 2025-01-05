@@ -1,24 +1,24 @@
-1. Abba - Slipping Through My Fingers
-1. Alphaville - Forever Young
-1. Aly & AJ - Potential Breakup Song
-1. Arctic Monkeys - 505
-1. Arctic Monkeys - I Wanna Be Yours
-1. Akon - Bananza (Belly Dancer)
-1. Bag Raiders - Shooting Stars
-1. Beach House - Space Song
-1. Becky G - Shower
-1. Børns - Electric Love
-1. Cage the Elephant - Cigarette Daydreams
-1. Charli XCX - Unlock It
-1. Clean Bandit - Symphony
-1. Demi Lovato - Cool for the Summer
-1. FKA twigs - Cellophane
-1. Fleetwood Mac - Dreams
-1. Florence + The Machine - Dog Days Are Over
-1. Frank Ocean - Lost
-1. Ghost Town DJs - My Boo
-1. GoldLink - Crew
-1. Gym Class Heroes - Cupid's Chokehold
+1. Abba - Slipping Through My Fingers [1980s, TikTok audio]
+1. Alphaville - Forever Young [1980s, TikTok trend]
+1. Aly & AJ - Potential Breakup Song [2000s, TikTok viral video]
+1. Arctic Monkeys - 505 [2000s, Spotify]
+1. Arctic Monkeys - I Wanna Be Yours [2013, Spotify]
+1. Akon - Bananza (Belly Dancer) [2000s, popular remix]
+1. Bag Raiders - Shooting Stars [2000s, meme]
+1. Beach House - Space Song [2015, Spotify]
+1. Becky G - Shower [2014, TikTok audio]
+1. Børns - Electric Love [2015, TikTok trend]
+1. Cage the Elephant - Cigarette Daydreams [2014, Spotify]
+1. Charli XCX - Unlock It [2017, TikTok audio]
+1. Clean Bandit - Symphony [2017, TikTok trend]
+1. Demi Lovato - Cool for the Summer [2015, TikTok audio]
+1. FKA twigs - Cellophane [2019, TikTok viral video/trend]
+1. Fleetwood Mac - Dreams [1970s, TikTok viral video]
+1. Florence + The Machine - Dog Days Are Over [2000s, usage in Guardians of the Galaxy Vol. 3]
+1. Frank Ocean - Lost [2012, TikTok audio]
+1. Ghost Town DJs - My Boo [1990s, Vine trend]
+1. GoldLink - Crew [2017, TikTok audio]
+1. Gym Class Heroes - Cupid's Chokehold [2000s, TikTok audio]
 1. Imogen Heap - Headlock
 1. J. Cole - No Role Modelz
 1. Kate Bush - Running Up That Hill
@@ -33,6 +33,7 @@
 1. Mariah Carey - It's a Wrap
 1. Mariah Carey - Obsessed
 1. Marina - Primadonna
+1. Mason - Perfect (Exceeder)
 1. Matthew Wilder - Break My Stride
 1. Melanie Martinez - Play Date
 1. Metallica - Master of Puppets

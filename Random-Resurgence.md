@@ -1,65 +1,71 @@
-* Abba - Slipping Through My Fingers
-* Aly & AJ - Potential Breakup Song
-* Arctic Monkeys - 505
-* Arctic Monkeys - I Wanna Be Yours
-* Akon - Bananza (Belly Dancer)
-* Bag Raiders - Shooting Stars
-* Beach House - Space Song
-* Becky G - Shower
-* Børns - Electric Love
-* Cage the Elephant - Cigarette Daydreams
-* Charli XCX - Unlock It
-* Clean Bandit - Symphony
-* Demi Lovato - Cool for the Summer
-* FKA twigs - Cellophane
-* Fleetwood Mac - Dreams
-* Florence + The Machine - Dog Days Are Over
-* Frank Ocean - Lost
-* Ghost Town DJs - My Boo
-* GoldLink - Crew
-* Gym Class Heroes - Cupid's Chokehold
-* J. Cole - No Role Modelz
-* Kate Bush - Running Up That Hill
-* Kendrick Lamar - Money Trees
-* Lady Gaga - Bloody Mary
-* Lil Baby - Freestyle
-* Lizzo - Good As Hell
-* Mac DeMarco - Heart to Heart
-* Mac Miller - The Spins
-* Måneskin - Beggin'
-* Mariah Carey - It's a Wrap
-* Mariah Carey - Obsessed
-* Marina - Primadonna
-* Matthew Wilder - Break My Stride
-* Melanie Martinez - Play Date
-* Metallica - Master of Puppets
-* Miguel - Sure Thing
-* The Neighbourhood - Sweater Weather
-* Natasha Bedingfield - Unwritten
-* Nelly Furtado - Promiscuous
-* Nelly Furtado - Say It Right
-* Nirvana - Something in the Way
-* Olivia Newton-John - Hopelessly Devoted to You
-* One Direction - Night Changes
-* Paloma Faith - Only Love Can Hurt Like This
-* Patrice Rushen - Forget Me Nots
-* Paul Anka - Put Your Head on My Shoulder
-* Pharrell Williams - Just a Cloud Away
-* Pia Mia - Do It Again
-* Playboi Carti - Sky
-* Reba McEntire - I'm a Survivor
-* Sam Smith - Like I Can
-* Sia - Unstoppable
-* Simple Plan - I'm Just a Kid
-* Sophie Ellis-Bextor - Murder on the Dancefloor
-* Steve Lacy - Dark Red
-* Stromae - Alors on danse
-* Tame Impala - The Less I Know The Better
-* Taylor Swift - Cruel Summer
-* Tears for Fears - Everybody Wants to Rule the World
-* Thundercat - Them Changes
-* Tom Odell - Another Love
-* Tyler, the Creator - See You Again
-* The Weeknd - Die For You
-* Wheatus - Teenage Dirtbag
-* Willow - Wait a Minute!
+1. Abba - Slipping Through My Fingers
+1. Alphaville - Forever Young
+1. Aly & AJ - Potential Breakup Song
+1. Arctic Monkeys - 505
+1. Arctic Monkeys - I Wanna Be Yours
+1. Akon - Bananza (Belly Dancer)
+1. Bag Raiders - Shooting Stars
+1. Beach House - Space Song
+1. Becky G - Shower
+1. Børns - Electric Love
+1. Cage the Elephant - Cigarette Daydreams
+1. Charli XCX - Unlock It
+1. Clean Bandit - Symphony
+1. Demi Lovato - Cool for the Summer
+1. FKA twigs - Cellophane
+1. Fleetwood Mac - Dreams
+1. Florence + The Machine - Dog Days Are Over
+1. Frank Ocean - Lost
+1. Ghost Town DJs - My Boo
+1. GoldLink - Crew
+1. Gym Class Heroes - Cupid's Chokehold
+1. Imogen Heap - Headlock
+1. J. Cole - No Role Modelz
+1. Kate Bush - Running Up That Hill
+1. Kendrick Lamar - Money Trees
+1. Lady Gaga - Bloody Mary
+1. Lil Baby - Freestyle
+1. Lizzo - Good As Hell
+1. Mac DeMarco - Heart to Heart
+1. Mac Miller - The Spins
+1. Madonna - Like a Prayer
+1. Måneskin - Beggin'
+1. Mariah Carey - It's a Wrap
+1. Mariah Carey - Obsessed
+1. Marina - Primadonna
+1. Matthew Wilder - Break My Stride
+1. Melanie Martinez - Play Date
+1. Metallica - Master of Puppets
+1. Miguel - Sure Thing
+1. The Neighbourhood - Sweater Weather
+1. Natasha Bedingfield - Unwritten
+1. Nelly Furtado - Promiscuous
+1. Nelly Furtado - Say It Right
+1. Nirvana - Something in the Way
+1. NSYNC - Bye Bye Bye
+1. Olivia Newton-John - Hopelessly Devoted to You
+1. One Direction - Night Changes
+1. Paloma Faith - Only Love Can Hurt Like This
+1. Patrice Rushen - Forget Me Nots
+1. Paul Anka - Put Your Head on My Shoulder
+1. Pharrell Williams - Just a Cloud Away
+1. Pia Mia - Do It Again
+1. Playboi Carti - Sky
+1. Reba McEntire - I'm a Survivor
+1. Rihanna - Breakin' Dishes
+1. Sam Smith - Like I Can
+1. Sia - Unstoppable
+1. Simple Plan - I'm Just a Kid
+1. Sophie Ellis-Bextor - Murder on the Dancefloor
+1. Steve Lacy - Dark Red
+1. Stromae - Alors on danse
+1. Tame Impala - The Less I Know The Better
+1. Taylor Swift - Cruel Summer
+1. Tears for Fears - Everybody Wants to Rule the World
+1. Thundercat - Them Changes
+1. Tom Odell - Another Love
+1. Tyler, the Creator - See You Again
+1. The Weeknd - Die For You
+1. Wheatus - Teenage Dirtbag
+1. Willow - Wait a Minute!
+1. Yeah Yeah Yeahs - Maps

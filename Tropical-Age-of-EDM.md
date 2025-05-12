@@ -19,7 +19,6 @@
 1. Galantis - No Money
 1. Jonas Blue - By Your Side (with Raye)
 1. Jonas Blue - Fast Car (with Dakota)
-1. Jonas Blue - Mama (with William Singe)
 1. Jonas Blue - Perfect Strangers (with JP Cooper)
 1. Jonas Blue - Rise (with Jack & Jack)
 1. Kungs - This Girl (with Cookin' on 3 Burners)
@@ -37,13 +36,14 @@
 1. Matoma - All Night (with The Vamps)
 1. Matoma - False Alarm (with Becky Hill)
 1. Matoma - Old Thing Back (with The Notorious B.I.G., Ja Rule & Ralph Tresvant)
-1. Matoma - Running Out (with Astrid S)
 1. Mike Perry - The Ocean
 1. MØ - Final Song
 1. Mura Masa - 1 Night (with Charli XCX)
 1. Mura Masa - Love$ick (with A$AP Rocky)
 1. Neiked - Sexual (with Dyo)
+1. Nevada - The Mack (with Mark Morrison & Fetty Wap)
 1. NOTD - So Close (with Felix Jaehn, Captain Cuts & Georgia Ku)
+1. Petit Biscuit - Sunset Lover
 1. Sam Feldt - Show Me Love (with Kimberly Anne & EDX)
 1. Sam Feldt - Post Malone (with Rani)
 1. Sigala - Came Here For Love (with Ella Eyre)
@@ -54,9 +54,12 @@
 1. Surf Mesa - ily (with Emilee)
 
 BONUS RATE:
+1. Camila Cabello - Crying in the Club
 1. Ed Sheeran - Shape of You
 1. Hailee Steinfeld - Most Girls
 1. Justin Bieber - What Do You Mean?
+1. Lady Gaga - The Cure
+1. Mabel - Don't Call Me Up
 1. Maroon 5 - Don't Wanna Know (with Kendrick Lamar)
 1. Sia - Cheap Thrills
 1. Zara Larsson - Lush Life

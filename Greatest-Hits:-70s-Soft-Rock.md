@@ -1,22 +1,3 @@
-Beach Boys:
-
-1. Surfin' Safari
-1. Surfin' U.S.A.
-1. Surfer Girl
-1. Fun, Fun, Fun
-1. I Get Around
-1. Don't Worry Baby
-1. Help Me, Rhonda
-1. California Girls
-1. Barbara Ann
-1. Sloop John B
-1. Wouldn't It Be Nice
-1. God Only Knows
-1. Good Vibrations
-1. Sail On, Sailor
-1. California Dreamin'
-1. Kokomo
-
 Eagles:
 
 1. Take It Easy
@@ -54,3 +35,22 @@ Fleetwood Mac:
 1. Big Love
 1. Little Lies
 1. Everywhere
+
+Paul McCartney & Wings:
+
+1. Maybe I'm Amazed
+1. Another Day
+1. Uncle Albert / Admiral Halsey
+1. My Love
+1. Live and Let Die
+1. Jet
+1. Band on the Run
+1. Let Me Roll It
+1. Silly Love Songs
+1. Let 'Em In
+1. Mull of Kintyre
+1. With a Little Luck
+1. Coming Up
+1. Ebony and Ivory
+1. The Girl Is Mine
+1. Say Say Say

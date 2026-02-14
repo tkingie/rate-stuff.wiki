@@ -2,10 +2,10 @@ Phil Collins:
 
 1. Genesis - Follow You Follow Me
 1. Genesis - Misunderstanding
-1. Genesis - Abacab
 1. Phil Collins - In the Air Tonight
 1. Phil Collins - You Can't Hurry Love
 1. Genesis - That's All
+1. Genesis - Home By The Sea
 1. Phil Collins - Against All Odds (Take a Look at Me Now)
 1. Phil Collins - Easy Lover [with Philip Bailey]
 1. Phil Collins - Sussudio
@@ -14,7 +14,7 @@ Phil Collins:
 1. Genesis - In Too Deep
 1. Genesis - Land of Confusion
 1. Phil Collins - Another Day In Paradise
-1. Phil Collins - I Wish It Would Rain Down
+1. Phil Collins - Something Happened on the Way to Heaven
 1. Genesis - I Can't Dance
 
 Steve Winwood:
